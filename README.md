@@ -2,6 +2,10 @@
 
 블랙박스 영상에서 흐릿한 자동차 번호판을 고화질로 복원하는 딥러닝 기반 화질 개선 시스템입니다.
 
+복원 과정을 33초로 정리한 소개 영상입니다(소리 없음).
+
+https://github.com/user-attachments/assets/8d28c41e-5a14-40f4-bde8-6a479c579752
+
 <img src="src/workflow.png" width="800">
 
 ## 주요 기능
