@@ -4,7 +4,7 @@
 
 복원 과정을 33초로 정리한 소개 영상입니다(소리 없음).
 
-https://github.com/user-attachments/assets/044cae56-afc8-40a3-b8b7-5b9c4183f9fe
+https://github.com/user-attachments/assets/8d28c41e-5a14-40f4-bde8-6a479c579752
 
 <img src="src/workflow.png" width="800">
 
