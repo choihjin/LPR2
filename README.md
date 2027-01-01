@@ -110,6 +110,6 @@ python main.py
 ## 참고 문헌
 - [DeepLabV3 (Chen et al., 2017)](https://arxiv.org/abs/1706.05587)
 - [FlowFormer++ (Shi et al., 2023)](https://arxiv.org/abs/2303.01237)
-- [TCDM (Scene Text Restoration)](https://arxiv.org/abs/2203.09388)
+- [TCDM (Scene Text Restoration)](https://arxiv.org/abs/2311.09759)
 
 [📄 캡스톤 디자인 판넬 PDF 보기](src/capstone_panel.pdf)
